@@ -99,9 +99,12 @@ Dynamic VPN peer provisioning • Secure authentication • Encrypted tunnels �
 
 | Interface | Preview |
 |---|---|
-| 🖥️ VPN Client GUI | Add Screenshot |
-| 📊 Admin Dashboard | Add Screenshot |
-| 🌐 Active WireGuard Peers | Add Screenshot |
+| 🖥️ VPN Client GUI | <img width="506" height="680" alt="Screenshot 2026-05-24 at 11 39 12 PM" src="https://github.com/user-attachments/assets/ec2e5d3a-9a23-48a0-857f-5a80858cfcb3" />
+|
+| 📊 Admin Dashboard | <img width="904" height="634" alt="Screenshot 2026-05-24 at 11 40 16 PM" src="https://github.com/user-attachments/assets/1b09958b-a55a-4935-aae1-29c0ad290f09" />
+|
+| 🌐 Active WireGuard Peers | <img width="630" height="327" alt="Screenshot 2026-05-24 at 11 41 26 PM" src="https://github.com/user-attachments/assets/e21c43d6-6171-4a29-bba8-cf13aa44d690" />
+|
 
 ---
 
